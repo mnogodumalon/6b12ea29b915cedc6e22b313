@@ -1,0 +1,23 @@
+{
+  "VeranstaltungenDialog.tsx": {
+    "titel": "z. B. Sommerkonzert im Park",
+    "datum": "Wann findet es statt?",
+    "beschreibung": "Worum geht es?",
+    "veranstaltungsort": "z. B. Stadthalle",
+    "max_plaetze": "z. B. 120"
+  },
+  "ProgrammpunkteDialog.tsx": {
+    "veranstaltung": "Welche Veranstaltung?",
+    "beginn": "Wann beginnt der Programmpunkt?",
+    "programmtitel": "z. B. Eröffnungskonzert",
+    "ortsname": "z. B. Stadttheater",
+    "programmbeschreibung": "Worum geht es?"
+  },
+  "AnmeldungenDialog.tsx": {
+    "veranstaltung": "Welche Veranstaltung?",
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "email": "z. B. anna.mueller@beispiel.de",
+    "anzahl_personen": "z. B. 2"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "Veranstaltungen": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "datum"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da es nur einzelne Stammdaten ohne numerische Berechnungskette gibt (kein Datumspaar, kein Preis)."
+    },
+    "Programmpunkte": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "beginn"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es kein Datumspaar und keine Menge mit Preis gibt und max_plaetze nicht sinnvoll in eine Berechnung einfließt."
+    },
+    "Anmeldungen": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "anzahl_personen"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da es kein Datumspaar und keinen Preis über applookup gibt; max_plaetze ist nur eine Kapazität und keine Berechnungsgrundlage."
+    }
+  }
+}

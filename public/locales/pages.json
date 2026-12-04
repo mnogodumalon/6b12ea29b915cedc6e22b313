@@ -1,0 +1,27 @@
+{
+  "pages": {
+    "en": {
+      "Aktuell stehen keine kommenden Veranstaltungen an.": "There are currently no upcoming events.",
+      "Alle Sparten": "All categories",
+      "Alles entspannt — nächste Veranstaltung: {0}": "All relaxed — next event: {0}",
+      "Als Nächstes: {0} am {1}{2}.": "Next up: {0} on {1}{2}.",
+      "Angemeldete Personen": "Registered people",
+      "Anmeldung erfassen": "Record registration",
+      "Ausgebucht": "Sold out",
+      "Fast ausgebucht": "Almost sold out",
+      "Keine Veranstaltungen für diese Auswahl.": "No events for this selection.",
+      "Keine kommenden Programmpunkte.": "No upcoming program items.",
+      "Kommende Veranstaltungen": "Upcoming events",
+      "Noch keine Veranstaltungen angelegt.": "No events created yet.",
+      "Noch {0} Plätze": "{0} spots left",
+      "Nächster Programmpunkt: {0} ({1})": "Next program item: {0} ({1})",
+      "Programm der nächsten Tage": "Program for the next few days",
+      "Veranstaltung anlegen": "Create event",
+      "Veranstaltung öffnen": "Open event",
+      "hat mehr Anmeldungen als Plätze.": "has more registrations than spots.",
+      "{0} frei": "{0} available",
+      "{0} von {1} Plätzen belegt": "{0} of {1} spots taken"
+    }
+  },
+  "v": 1
+}
