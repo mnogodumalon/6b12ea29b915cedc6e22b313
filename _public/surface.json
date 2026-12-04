@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "programm",
+      "component": "designed/Programm",
+      "title": "Programm",
+      "endpoints": [
+        {
+          "entity": "veranstaltungen",
+          "op": "list",
+          "fields": [
+            "titel",
+            "sparte",
+            "datum",
+            "veranstaltungsort",
+            "beschreibung"
+          ]
+        },
+        {
+          "entity": "programmpunkte",
+          "op": "list",
+          "fields": [
+            "veranstaltung",
+            "beginn",
+            "programmtitel",
+            "ortsname",
+            "spielort",
+            "programmbeschreibung"
+          ]
+        }
+      ],
+      "link_param": {
+        "name": "veranstaltung",
+        "entity": "veranstaltungen",
+        "label_field": "titel"
+      }
+    },
+    {
+      "slug": "anmeldung",
+      "component": "designed/Anmeldung",
+      "title": "Anmeldung",
+      "endpoints": [
+        {
+          "entity": "veranstaltungen",
+          "op": "list",
+          "fields": [
+            "titel",
+            "sparte",
+            "datum",
+            "veranstaltungsort",
+            "beschreibung",
+            "max_plaetze"
+          ]
+        },
+        {
+          "entity": "programmpunkte",
+          "op": "list",
+          "fields": [
+            "veranstaltung",
+            "beginn",
+            "programmtitel",
+            "ortsname",
+            "programmbeschreibung"
+          ]
+        },
+        {
+          "entity": "anmeldungen",
+          "op": "list",
+          "fields": [
+            "veranstaltung",
+            "anzahl_personen"
+          ],
+          "purpose": "availability",
+          "availability_fields": [
+            "veranstaltung",
+            "anzahl_personen"
+          ],
+          "max_records": 500
+        },
+        {
+          "entity": "anmeldungen",
+          "op": "create",
+          "fields": [
+            "veranstaltung",
+            "vorname",
+            "nachname",
+            "email",
+            "anzahl_personen"
+          ],
+          "typed": [
+            "vorname",
+            "email",
+            "anzahl_personen"
+          ]
+        }
+      ],
+      "link_param": {
+        "name": "veranstaltung",
+        "entity": "veranstaltungen",
+        "label_field": "titel"
+      },
+      "door_per_record": true
+    }
+  ]
+}

@@ -20,6 +20,7 @@
 import type { ComponentType } from 'react';
 
 // <custom:intent-imports>
+import { IconCalendarPlus, IconUserPlus } from '@tabler/icons-react';
 // </custom:intent-imports>
 
 export interface IntentLink {
@@ -42,6 +43,8 @@ export interface IntentLink {
 
 export const INTENTS: IntentLink[] = [
   // <custom:intents>
+  { path: '/intents/veranstaltung-anlegen', label: { de: 'Veranstaltung mit Programmpunkten anlegen', en: 'Create event with programme items' }, icon: IconCalendarPlus, description: 'Eine neue Veranstaltung der Kulturtage anlegen und gleich ihre Programmpunkte mit Uhrzeit, Titel und Ort erfassen.' },
+  { path: '/intents/anmeldung-erfassen', label: { de: 'Anmeldung erfassen', en: 'Register a guest' }, icon: IconUserPlus, description: 'Eine Anmeldung, die das Team telefonisch oder persönlich erhält, für eine Veranstaltung mit freien Plätzen eintragen.' },
   // </custom:intents>
 ];
 
@@ -52,7 +55,7 @@ export const INTENTS: IntentLink[] = [
  * purpose — a scaffold update resets it to false (self-healing if Phase 2
  * never ran).
  */
-export const INTENTS_PENDING = true;
+export const INTENTS_PENDING = false;
 
 /**
  * When the Phase-1 bundle was deployed (ISO, set by the service together with
